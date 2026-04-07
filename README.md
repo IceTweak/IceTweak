@@ -100,5 +100,8 @@ func main() {
 	wg.Wait()
 }
 ```
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=IceTweak&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
+
+[![IceTweak's GitHub stats](https://github-readme-stats.vercel.app/api?username=IceTweak)](https://github.com/anuraghazra/github-readme-stats)
 
 ![](https://komarev.com/ghpvc/?username=IceTweak)

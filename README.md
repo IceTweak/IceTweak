@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" alt="IceTweak — Go · Distributed Systems · BCI" src="https://capsule-render.vercel.app/api?type=soft&color=161B22&height=155&section=header&text=IceTweak&fontColor=69C16E&fontSize=54&fontAlignY=40&desc=Go%20%2F%20Distributed%20Systems%20%2F%20BCI&descSize=15&descAlignY=70" />
+<img width="100%" alt="IceTweak — Go · Distributed Systems · BCI" src="https://capsule-render.vercel.app/api?type=soft&color=161B22&height=155&section=header&text=IceTweak&fontColor=A7F883&fontSize=54&fontAlignY=40&desc=Go%20%2F%20Distributed%20Systems%20%2F%20BCI&descSize=15&descAlignY=70" />
 
 [![Codewars](https://www.codewars.com/users/IceTweak/badges/micro)](https://www.codewars.com/users/IceTweak)
 ![Profile views](https://komarev.com/ghpvc/?username=IceTweak&label=PROFILE%20VIEWS&color=6272A4&style=flat-square)

@@ -1,63 +1,57 @@
-> [![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=Are+you+alive+or+just+existing?)](https://git.io/typing-svg)
+<div align="center">
 
-### Долго выбираешь какую крипту купить📉? Лучши выбери цветы маме 📈
+<img width="100%" alt="IceTweak — Go · Distributed Systems · BCI" src="https://capsule-render.vercel.app/api?type=soft&color=161B22&height=155&section=header&text=IceTweak&fontColor=69C16E&fontSize=54&fontAlignY=40&desc=Go%20%2F%20Distributed%20Systems%20%2F%20BCI&descSize=15&descAlignY=70" />
 
-### BDD - Blockchain Driven Development
+[![Codewars](https://www.codewars.com/users/IceTweak/badges/micro)](https://www.codewars.com/users/IceTweak)
+![Profile views](https://komarev.com/ghpvc/?username=IceTweak&label=PROFILE%20VIEWS&color=6272A4&style=flat-square)
 
-**_Кто ты без ZK rollups?_**
+</div>
 
-![**_Кто ты без ZK rollups?_**](https://miro.medium.com/v2/resize:fit:500/1*gov3hQVRFsU9ct3DoZx4PQ.jpeg)
+## `01` / whoami
 
-- CI/CD - ~Cannabis~ Integration / ~Cannabis~ Delivery и тут собрать пайп куда проще
-- "Давай сделаем NFT drop на Solana, а потом пообнимаемся"
-- Когда люди перестают читать книжки - они попадают во вротенд
-- Replicate your replications while you distribute your distributions
+```yaml
+user: "IceTweak"
+languages: [Go, TypeScript, Python]
+interests:
+  engineering:
+    - "Microservices & distributed systems"
+    - "gRPC & Protocol Buffers"
+    - "Concurrency & asynchronous I/O"
+    - "I/O-bound workloads & performance"
+  research:
+    - "Brain-computer interfaces (BCI)"
+    - "Neurotechnology"
+    - "Neural signal processing"
+    - "Computational neuroscience"
+```
 
-## 🧰🛠️ Батин ящик с инструментами
+## `02` / tech stack
 
-![Debian](https://img.shields.io/badge/OS-Debian-informational?style=for-the-badge&logo=debian&logoColor=BD93F9&color=f2e9c2&labelColor=282A36)
-![zsh](https://img.shields.io/badge/Shell-Zsh-informational?style=for-the-badge&logo=Zsh&logoColor=BD93F9&color=f2e9c2&labelColor=282A36)
-![VSCode](https://img.shields.io/badge/Editor-VSCode-informational?style=for-the-badge&logo=codeium&logoColor=BD93F9&color=f2e9c2&labelColor=282A36)
+| Domain | Tools |
+| :--- | :--- |
+| **Tooling** | ![Debian](https://img.shields.io/badge/Debian-282A36?style=flat-square&logo=debian&logoColor=BD93F9) ![Zsh](https://img.shields.io/badge/Zsh-282A36?style=flat-square&logo=zsh&logoColor=BD93F9) ![Zed](https://img.shields.io/badge/Zed-282A36?style=flat-square&logo=zedindustries&logoColor=BD93F9) |
+| **Languages** | ![Go](https://img.shields.io/badge/Go-282A36?style=flat-square&logo=go&logoColor=50FA7B) ![TypeScript](https://img.shields.io/badge/TypeScript-282A36?style=flat-square&logo=typescript&logoColor=50FA7B) ![Python](https://img.shields.io/badge/Python-282A36?style=flat-square&logo=pyt&logoColor=50FA7B) |
+| **Data** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-282A36?style=flat-square&logo=postgresql&logoColor=F2E9C2) ![MongoDB](https://img.shields.io/badge/MongoDB-282A36?style=flat-square&logo=mongodb&logoColor=F2E9C2) ![Redis](https://img.shields.io/badge/Redis-282A36?style=flat-square&logo=redis&logoColor=F2E9C2) |
+| **Infrastructure** | ![Docker](https://img.shields.io/badge/Docker-282A36?style=flat-square&logo=docker&logoColor=8BE9FD) ![Kubernetes](https://img.shields.io/badge/Kubernetes-282A36?style=flat-square&logo=kubernetes&logoColor=8BE9FD) ![Helm](https://img.shields.io/badge/Helm-282A36?style=flat-square&logo=helm&logoColor=8BE9FD) ![Nginx](https://img.shields.io/badge/Nginx-282A36?style=flat-square&logo=nginx&logoColor=8BE9FD) |
+| **Observability** | ![Prometheus](https://img.shields.io/badge/Prometheus-282A36?style=flat-square&logo=prometheus&logoColor=FF79C6) ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-282A36?style=flat-square&logo=elasticsearch&logoColor=FF79C6) ![Kibana](https://img.shields.io/badge/Kibana-282A36?style=flat-square&logo=kibana&logoColor=FF79C6) ![Logstash](https://img.shields.io/badge/Logstash-282A36?style=flat-square&logo=logstash&logoColor=FF79C6) |
 
-![Go](https://img.shields.io/badge/Lang-Go-informational?style=for-the-badge&logo=go&logoColor=BD93F9&color=f2e9c2&labelColor=282A36)
-![TS](https://img.shields.io/badge/Lang-TypeScript-informational?style=for-the-badge&logo=typescript&logoColor=BD93F9&color=f2e9c2&labelColor=282A36)
-![Solidity](https://img.shields.io/badge/Lang-Solidity-informational?style=for-the-badge&logo=solidity&logoColor=BD93F9&color=f2e9c2&labelColor=282A36)
+## `03` / telemetry
 
-![MongoDB](https://img.shields.io/badge/DB-MongoDB-informational?style=for-the-badge&logo=mongodb&logoColor=BD93F9&color=f2e9c2&labelColor=282A36)
-![PostgreSQL](https://img.shields.io/badge/DB-PostgreSQL-informational?style=for-the-badge&logo=postgresql&logoColor=BD93F9&color=f2e9c2&labelColor=282A36)
-![Redis](https://img.shields.io/badge/DB-Redis-informational?style=for-the-badge&logo=redis&logoColor=BD93F9&color=f2e9c2&labelColor=282A36)
+<div align="center">
 
-![Docker](https://img.shields.io/badge/OPS-Docker-informational?style=for-the-badge&logo=docker&logoColor=BD93F9&color=f2e9c2&labelColor=282A36)
-![K8S](https://img.shields.io/badge/OPS-Kubernetes-informational?style=for-the-badge&logo=kubernetes&logoColor=BD93F9&color=f2e9c2&labelColor=282A36)
-![Helm](https://img.shields.io/badge/OPS-Helm-informational?style=for-the-badge&logo=helm&logoColor=BD93F9&color=f2e9c2&labelColor=282A36)
-![Nginx](https://img.shields.io/badge/OPS-Nginx-informational?style=for-the-badge&logo=nginx&logoColor=BD93F9&color=f2e9c2&labelColor=282A36)
+<img width="100%" alt="GitHub contribution history" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=IceTweak&theme=github_dark" />
 
-![Prometheus](https://img.shields.io/badge/SRE-Prometheus-informational?style=for-the-badge&logo=prometheus&logoColor=BD93F9&color=f2e9c2&labelColor=282A36)
-![Elasticsearch](https://img.shields.io/badge/SRE-Elasticsearch-informational?style=for-the-badge&logo=elasticsearch&logoColor=BD93F9&color=f2e9c2&labelColor=282A36)
+<img width="49%" alt="GitHub statistics" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=IceTweak&theme=github_dark" />
+<img width="49%" alt="Top languages" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=IceTweak&theme=github_dark" />
 
-![Kibana](https://img.shields.io/badge/SRE-Kibana-informational?style=for-the-badge&logo=kibana&logoColor=BD93F9&color=f2e9c2&labelColor=282A36)
-![Logstash](https://img.shields.io/badge/SRE-Logstash-informational?style=for-the-badge&logo=logstash&logoColor=BD93F9&color=f2e9c2&labelColor=282A36)
+[![GitHub Streak](https://streak-stats.demolab.com?user=IceTweak&theme=github_dark&hide_border=true)](https://github.com/DenverCoder1/github-readme-streak-stats)
 
-> я div`ы выравниваю для души, а так то у меня свой Web3 стартап на **three hundred bucks 💸**
+</div>
 
-![React](https://img.shields.io/badge/UI-React-informational?style=for-the-badge&logo=React&logoColor=BD93F9&color=f2e9c2&labelColor=282A36)
-![NextJS](https://img.shields.io/badge/UI-NextJS-informational?style=for-the-badge&logo=nextdotjs&logoColor=BD93F9&color=f2e9c2&labelColor=282A36)
+---
 
-> Крипта, крипта, крипта - много крипты!!!
+<div align="center">
 
-![Ethereum](https://img.shields.io/badge/Blockchain-Ethereum-informational?style=for-the-badge&logo=ethereum&logoColor=BD93F9&color=f2e9c2&labelColor=282A36)
-![NEAR](https://img.shields.io/badge/Blockchain-NEAR-informational?style=for-the-badge&logo=near&logoColor=BD93F9&color=f2e9c2&labelColor=282A36)
+`$ exit 0`
 
-![Polygon](https://img.shields.io/badge/Blockchain-Polygon-informational?style=for-the-badge&logo=polygon&logoColor=BD93F9&color=f2e9c2&labelColor=282A36)
-![HLF](https://img.shields.io/badge/Blockchain-Hyperledger-informational?style=for-the-badge&logo=hyperledger&logoColor=BD93F9&color=f2e9c2&labelColor=282A36)
-
-![Uniswap](https://img.shields.io/badge/DeFi-Uniswap-informational?style=for-the-badge&logo=unicorn&logoColor=BD93F9&color=f2e9c2&labelColor=282A36)
-![AAVE](https://img.shields.io/badge/DeFi-AAVE-informational?style=for-the-badge&logo=aave&logoColor=BD93F9&color=f2e9c2&labelColor=282A36)
-![Balancer](https://img.shields.io/badge/DeFi-Balancer-informational?style=for-the-badge&logo=balancer&logoColor=BD93F9&color=f2e9c2&labelColor=282A36)
-
-## 🔥 Stats
-
-![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=IceTweak&theme=dark) ![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=IceTweak&theme=dark) [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=IceTweak&theme=dark&hide_border=true&fire=EB7F00)](https://git.io/streak-stats)
-
-
-[![codewars](https://www.codewars.com/users/IceTweak/badges/micro)](https://www.codewars.com/users/IceTweak) ![](https://komarev.com/ghpvc/?username=IceTweak)
+</div>
